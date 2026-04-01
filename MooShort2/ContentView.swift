@@ -1,24 +1,23 @@
 //
 //  ContentView.swift
-//  MooShort2
+//  SiriExample
 //
-//  Created by Quanpeng Yang on 4/1/26.
+//  Created by Quanpeng Yang on 3/31/26.
 //
 
 import SwiftUI
 
 struct ContentView: View {
+    @State private var appData = ApplicationData.shared
+    
     var body: some View {
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+            Text(appData.message)
+                .font(.title) // Added for a bit of flair
+                .padding()
+            
+            Spacer()
         }
         .padding()
     }
-}
-
-#Preview {
-    ContentView()
 }
